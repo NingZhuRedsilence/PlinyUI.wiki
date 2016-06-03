@@ -1,47 +1,47 @@
 ##PlinyPad Documentation (05/16/2016 - )
 
-###Developer's Perspective
+1. *Background of Pliny (What is Pliny/What does it do)*
+1. *Significance (Why is Pliny important)*
+1. *Methods (What about Pliny is essential for a dev to develop on top of Pliny)*
+1. *What is PlinyPad*
+    2. Developer's Perspective
+        Problem statement
+        Pliny needs to reach as many developers and general users as possible In order to test functionalities, improve algorithms for program synthesis, produce impact and attract developers to contribute
+        Solution
+        Develop plugins for popular IDEs
+        To prompt the IDE plugins, make a web user interface as a trial version (partial feature or limited accesses in terms of languages or frequency of accessing?)
+        Features 
+        - Supports Java code search
+        - Show off the unique features Pliny has, which solve some pain of developers
+        - Definition may need to be more SMART
+        - For sample web UI (due in 3 weeks)
+            - 
+        Requirements and specifications
+        - Frontend
+            - Has a code input area, supports Java syntax highlighting
+            - Has a “Search” button,
+        - Backend
+            - Connects to TA4 services
+        - For interactive searching, we need to pass user input from TA4 to TA2?
 
-#### What is Pliny/What does it do
-#### Why is Pliny important
-#### What are essential knowledge for a dev to develop on top of Pliny
+        Timeline
+        By the end of summer [Specific date?]: Official release of web UI to the public. 
 
+        *Minimal Viable Product (MVP)*
 
-#### What is PlinyPad
-##### Problem statement
-Pliny needs to reach as many developers and general users as possible In order to test functionalities, improve algorithms for program synthesis, produce impact and attract developers to contribute
-Solution
-Develop plugins for popular IDEs
-To prompt the IDE plugins, make a web user interface as a trial version (partial feature or limited accesses in terms of languages or frequency of accessing?)
-For sample web UI (due in 3 weeks)
-Features 
-Supports Java code search
-Show off the unique features Pliny has, which solve some pain of developers
-Definition may need to be more SMART
-Requirements and specifications
-Frontend
-Has a code input area, supports Java syntax highlighting
-Has a “Search” button,
-Backend
-Connects to TA4 services
-For interactives, we need to pass user input from TA4 to TA2
-
-Timeline
-By the end of summer [Specific date?]: Official release of web UI to the public. 
-Minimal Viable Product (MVP) 
-June 15th
-End-to-End connectivity 
-A frontend that can search for code completion
-System Design for next iteration
-End of June
-something basic
-Mid July
-robust end-to-end system
-some front end capabilities -- a simple search/synthesis interface (without filtering of search results) and an IDE plugin for what Vijay has done.
-By the end of summer 
-Frontend should support the interactive features where a user can help iteratively refine the search by choosing the most similar non-exact matches?
-Pending
-3rd-party OAuth
+            - June 15th
+                - End-to-End connectivity 
+                - A frontend that can search for code completion
+                - System Design for next iteration
+            - End of June
+                - something basic
+            - Mid July
+                - Robust end-to-end system (talking about Pliny, not PlinyPad)
+                - Some front end capabilities -- a simple search/synthesis interface (without filtering of search results) and an IDE plugin for what Vijay has done.
+            - By the end of summer 
+                Frontend should support the interactive features where a user can help iteratively refine the search by choosing the most similar non-exact matches?
+        *Nice-to-have*
+            - 3rd-party OAuth
 Lasting repo that stores personal programs
 Backend
 Pending
