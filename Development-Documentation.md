@@ -1,9 +1,11 @@
 ##PlinyPad Documentation (05/16/2016 - )
 
 **Background of Pliny (What is Pliny/What does it do)**
+
 From one end, Pliny curates code from the internet (GitHub etc.), analyzes the correctness and features of the curated code, store them in a graph database such that the code are searchable by features. From the other end, a layer of analysis engine can generate queries based on statistical inference to search the code database. The search can be either to find principles of program synthesis to answer scientific questions or to find complete code to complete, verify or fix code snippets entered from interfaces facing end-users who build programs.
 
 **Significance (Why is Pliny important)**
+
 Higher level of purpose: advance understanding of program verification based on large amount of code that are on line. For end-users, Pliny interacts with end-users to iteratively refine query that gives the end-users complete code to fulfill the users' requirements of functionalities; finds errors/violations of correctness and provides probably fixes.
 
 **Architecture (What about Pliny is essential for a dev to develop on top of Pliny)**
