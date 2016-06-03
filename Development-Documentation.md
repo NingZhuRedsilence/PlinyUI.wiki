@@ -14,27 +14,27 @@ Higher level of purpose: advance understanding of program verification based on 
 
 **Developer's Perspective**
 
-    - Problem statement
+- Problem statement
         Pliny needs to reach as many developers and general users as possible, in order to test functionalities, improve algorithms for program synthesis, produce impact and attract developers to contribute to code base
-    - Solution
+- Solution
         - Develop plugins for popular IDEs
         - To prompt the IDE plugins, build a light web user interface as a trial version (Trial meaning? Partial feature or limited accesses in terms of languages or frequency of accessing? No intentional restriction needed if we release a basic yet attractive enough version and can attract devs to develop more and more features)
 
 **User's Perspective on the Issue that Pliny Wants to Solve**
 
-    - Problem statement
+- Problem statement
         Often when programming a function or a system, the developer (experienced or beginner) has a general idea of what he/she wants to do but need to figure out the exact code to implement the function or the system. This implementation process is time-taking and error-prone. Additionally, often many algorithms have been implemented in many ways, in many programming languages, and been verified. 
-   - Solution
+- Solution
         Have something that can tell the users what to do; to boost trust in the result, give explanation of why/how the result can execute what the users are trying to do. The result comes from search using information provided by the users (input: code pieces, keywords in programming languages, names of algorithms)
 
 Combined
-    - Features 
+- Features 
         - Supports Java code search
         - Show off the unique features Pliny has, which solve some pain of developers
         - Definition may need to be more SMART
         - For sample web UI (due in 3 weeks)
                         
-    - Requirements and specifications
+- Requirements and specifications
         - Frontend (McVVM)
             - Can take in a code input
             - Can trigger a “Search” action in PDB by the user
@@ -46,7 +46,7 @@ Combined
             - Connects to TA4 services
         - For interactive searching, we need to pass user input from TA4 to TA2?
 
-    - Minimal Viable Product (MVP) & Timeline
+- Minimal Viable Product (MVP) & Timeline
         - June 15th
             - End-to-End connectivity 
             - A frontend that can search for code completion
@@ -59,8 +59,6 @@ Combined
         - By the end of summer 
             -Most challenging: Interactive feature where a user can help iteratively refine the search by choosing the most similar/relevant search results
     
-
-
 **Future Extension [Or should be included in MVP??]**
 
     - Support languages other than Java
