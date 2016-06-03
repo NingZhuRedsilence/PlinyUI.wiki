@@ -40,6 +40,21 @@
                 - Robust end-to-end system (talking about Pliny, not PlinyPad)
                 - Some front end capabilities -- a simple search/synthesis interface (without filtering of search results) and an IDE plugin for what Vijay has done.
             - By the end of summer 
+    
+    1. User's Perspecitve
+
+        - Problem statement
+            Often when programming a function or a system, the developer ()
+        - Solution
+            Develop plugins for popular IDEs
+            To prompt the IDE plugins, make a web user interface as a trial version (partial feature or limited accesses in terms of languages or frequency of accessing?)
+        - Features 
+            - Supports Java code search
+            - Show off the unique features Pliny has, which solve some pain of developers
+            - Definition may need to be more SMART
+            - For sample web UI (due in 3 weeks)
+            
+        - Requirements and specifications
 
 **Future Extension [Or should be included in MVP??]**
     - Most challenging: Interactive feature where a user can help iteratively refine the search by choosing the most similar/relevant search results
