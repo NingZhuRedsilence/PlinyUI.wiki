@@ -41,10 +41,10 @@
                 - Some front end capabilities -- a simple search/synthesis interface (without filtering of search results) and an IDE plugin for what Vijay has done.
             - By the end of summer 
     
-    1. User's Perspecitve
+    1. User's Perspective on the Issue that Pliny Wants to Solve
 
         - Problem statement
-            Often when programming a function or a system, the developer ()
+            Often when programming a function or a system, the developer (experienced or beginner) has a general idea of what he/she wants to do but need to figure out the exact code to implement the function or the system. This implementation process is time-taking and error-prone. Additionally, often many algorithms have been implemented in many ways, in many programming languages, and been verified. 
         - Solution
             Develop plugins for popular IDEs
             To prompt the IDE plugins, make a web user interface as a trial version (partial feature or limited accesses in terms of languages or frequency of accessing?)
