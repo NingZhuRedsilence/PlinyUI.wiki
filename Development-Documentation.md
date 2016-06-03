@@ -73,9 +73,7 @@
 
 - *What kind of transformation/normalization should user input take before being process-able by PDB? Where should the pre-processing happen? Constraints & challenges & corner cases?* 
 
-- *What info in result are essential to users?* Code snippet; description of what the user is trying to do or an explanation of what the code does?
-
-Have predetermined demo use case (Demo plan) --> only possible for preloaded searches (e.g. binary search)?
+- *What info in result are essential to users?* Code snippet; description of what the user is trying to do or an explanation of what the code does? Have predetermined demo use case (Demo plan) --> only possible for preloaded searches (e.g. binary search)?
 
 - *How is this better than Google?* First, test-case verification
 
