@@ -1,6 +1,7 @@
-###PlinyPad Documentation (05/16/2016 - ??/??/2016)
+###PlinyPad Documentation (05/16/2016 - )
 
-####Problem statement
+####Developer's Perspective
+#####Problem statement
 Pliny needs to reach as many developers and general users as possible in order to test functionalities, improve algorithms for program synthesis, produce impact and attract developers to contribute
 Solution
 Develop plugins for popular IDEs
