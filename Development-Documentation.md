@@ -78,6 +78,7 @@ Higher level of purpose: advance understanding of program verification based on 
 
 **Problems & Questions**
 
+- Confirm requirements, especially for MVP; confirm timeline
 - *What kind of transformation/normalization should user input take before being process-able by PDB? Where should the pre-processing happen? Constraints & challenges & corner cases?* 
 The grant proposal mentioned that TA2 has normalizers that seem to connect to TA1. Should use them for normalizing user input too
 
