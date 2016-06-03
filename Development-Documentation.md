@@ -2,7 +2,7 @@
 
 ####Developer's Perspective
 
-#####1. Problem statement
+1. ##### Problem statement
 1. Pliny needs to reach as many developers and general users as possible in order to test functionalities, improve algorithms for program synthesis, produce impact and attract developers to contribute
 Solution
 Develop plugins for popular IDEs
