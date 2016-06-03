@@ -22,9 +22,13 @@
             - For sample web UI (due in 3 weeks)
             
         - Requirements and specifications
-            - Frontend
-                - Has a code input area, supports Java syntax highlighting
-                - Has a “Search” button,
+            - Frontend (McVVM)
+                - Can take in a code input
+                - Can trigger a “Search” action in PDB by the user
+                - Can highlight errors
+                - Can display search result
+                - Can sort search result
+                - Can choose and copy one result
             - Backend
                 - Connects to TA4 services
             - For interactive searching, we need to pass user input from TA4 to TA2?
