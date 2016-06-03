@@ -49,10 +49,13 @@ Combined
         - For interactive searching, we need to pass user input from TA4 to TA2?
 
 - Minimal Viable Product (MVP) & Timeline
+
         - June 15th
             - End-to-End connectivity 
-            - A frontend that can search for code completion
+            - A frontend that can fetch some code from the backend and display it
+            - Search for code completion
             - System Design for next iteration
+            - Build Java web services ????
         - End of June
             - something basic
         - Mid July
