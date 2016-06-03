@@ -70,45 +70,24 @@ Personal summary
 Goal: Make a user interface for Pliny, for Java by the end of summer, that will show off how unique and powerful Pliny is and solve some pain of developers such that they will want to use Pliny plugin & even develop for Pliny → Need to be more SMART
 The difference b/w Pliny & Eclipse autocompletion
 Code snippets that can compile & pass test cases ← gotta take in user test cases to prove that the code is what the user wants
-What I learned from PL ppl & Matt
-The problem Pliny is solving? Ask for grant proposal from Pliny project
-Pliny
-Architecture
-features of TA4  layer & features that can be grouped into different use cases and affect design of UI
+Optimization
+Features of TA4 layer & features of the UI that can be grouped into different use cases and affect design of UI
 Extensibility
-PPAD
-Architecture (need to confirm with Matt)
-Features and visuals → better be consistent with those IDE plugin. But I decide the features & visuals 
+
+Features and visuals → better be consistent with those IDE plugin. But I can decide the features & visuals?
+ 
 Sample e2e web connection from Yanxin
+
 Sample IDE connection from Vijay, need to follow up
-Questions posted by ppl (who do I report to - weekly report tot Swarat, who I directly work with - some PL ppl not determined yet, how long do I work - don’t know)
-Suggestions from ppl
-Plugin using web IDEs’ AP would be easier (Vijay), actually more difficult ‘cos the code base is complex and large (Tiago)
-Whether to ask TA4 ppl to write RESTful service → what exactly is RESTful service
-Ppl mentioned Dr. Java a lot , find out what is Dr. Java like
-Problems/my questions
-The most I care:
-Who do I work with daily
-Who can I consult and how much can I say about Pliny: 
-In Pliny: Yanxin seems pretty good at production (GrammaTech), Tiago & Vijay are academic, Jisheng is very good at tech details
-External: 
-Scott for web design
-Michael Byrne
-Business Marketing: for prompting Pliny through UI
-Doc on Google docs ok?
-Timeline & Todos (Before the next release (Internal release? To prove the concept of e2e functionality?) → June 3rd Friday guessed from people’s words, need S’s confirmation)
-SLB doc may need negotiation
-Jun 3rd Release/Demo?: UI supports entering incomplete code to search for code completion
+
 What kind of transformation/normalization should user input take before processable by PDB? Where should the preprocessing happen? Constraints & challenges & corner cases?
+
 What info should be in the Result? Should have a description of what the user is trying to do/explanation of the code 
-Have predetermined demo use case (Demo plan) → preloaded searches (e.g. binary search)
+Have predetermined demo use case (Demo plan) --> only possible for preloaded searches (e.g. binary search)?
+
 How is this better than Google? First, test-case verification
-Why is Yanxin’s Web UI not good enough for Demo? Probably just want a separate person on this project
-What’s relation b/w Yanxin’s UI & Matt’s?
 
-
-My own log
-My thoughts: 
-the interaction of sending available options to users, and users choose the right move and change the next set of selection is super similar to the game I was supposed to design in 505 <— by the end of summer
-Search code by user-provided test cases?
-Need to find out the history & past of Pliny, what's been done what's failed, how long it’s been
+**Thoughts: **
+- The interaction of sending available options to users, and users choose the right move and change the next set of selection is super similar to the game I was supposed to design in 505 <— by the end of summer
+- Search code by user-provided test cases?
+- Need to find out the history & past of Pliny, what's been done what's failed, how long it’s been
