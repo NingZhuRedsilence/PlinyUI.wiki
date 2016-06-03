@@ -83,7 +83,7 @@ Combined
 - *What kind of transformation/normalization should user input take before being process-able by PDB? Where should the pre-processing happen? Constraints & challenges & corner cases?* 
 The grant proposal mentioned that TA2 has normalizers that seem to connect to TA1. Should use them for normalizing user input too
 
-- *What info in result are essential to users?* Code snippet; description of what the user is trying to do or an explanation of what the code does? Have predetermined demo use case (Demo plan) --> only possible for preloaded searches (e.g. binary search)?
+- *What info in result are essential to users?* Code snippet; description of what the user is trying to do or an explanation of what the code does? Have predetermined demo use case (Demo plan) --> only possible for preloaded searches (e.g. binary search)? Layers of filtering of codes 
 
 - *How is this better than Google?* First, test-case verification
 
