@@ -85,6 +85,6 @@ The grant proposal mentioned that TA2 has normalizers that seem to connect to TA
 - *The difference b/w Pliny & Eclipse autocompletion?* Code snippets that can compile & pass test cases ← gotta take in user test cases to prove that the code is what the user wants
 
 **Thoughts: **
-- The interaction of sending available options to users, and users choose the right move and change the next set of selection is super similar to the game I was supposed to design in 505 <— by the end of summer
+- The interaction of sending available options to users, and users choose the right move and change the next set of selection is super similar to the game in 505
 - Search code by user-provided test cases?
 - Need to find out the history & past of Pliny, what's been done what's failed, how long it’s been
