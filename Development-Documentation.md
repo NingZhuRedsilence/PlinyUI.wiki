@@ -1,12 +1,14 @@
 ##PlinyPad Documentation (05/16/2016 - )
 
 **Background of Pliny (What is Pliny/What does it do)**
+Pliny curates code from the internet (GitHub etc.) 
 
 **Significance (Why is Pliny important)**
 
-**Methods (What about Pliny is essential for a dev to develop on top of Pliny)**
 
-**What is PlinyPad**
+**Architecture (What about Pliny is essential for a dev to develop on top of Pliny)**
+
+**PlinyPad**
 
     1. Developer's Perspective
 
@@ -63,10 +65,15 @@
 
     - Most challenging: Interactive feature where a user can help iteratively refine the search by choosing the most similar/relevant search results
     - Support languages other than Java
+    - Optimization
+        - Features of TA4 layer & features of the UI that can be grouped into different use cases and affect design of UI
+        - Scalability
+        - Extensibility in the context of open source project
     - Nice-to-have: highly valued by users, standard techniques, not specific/core to Pliny
         - 3rd-party OAuth
         - Lasting repo that stores personal programs
         - Backend: Pending
+        - Features and visuals → better be consistent with those IDE plugin. But I can decide the features & visuals?
 
 **Problems & Questions**
 
@@ -77,14 +84,6 @@
 - *How is this better than Google?* First, test-case verification
 
 - *The difference b/w Pliny & Eclipse autocompletion?* Code snippets that can compile & pass test cases ← gotta take in user test cases to prove that the code is what the user wants
-
-Goal: Make a user interface for Pliny, for Java by the end of summer, that will show off how unique and powerful Pliny is and solve some pain of developers such that they will want to use Pliny plugin & even develop for Pliny → Need to be more SMART
-
-
-Optimization
-- Features of TA4 layer & features of the UI that can be grouped into different use cases and affect design of UI
-
-- Features and visuals → better be consistent with those IDE plugin. But I can decide the features & visuals?
 
 **Thoughts: **
 - The interaction of sending available options to users, and users choose the right move and change the next set of selection is super similar to the game I was supposed to design in 505 <— by the end of summer
