@@ -40,15 +40,15 @@
                 - Robust end-to-end system (talking about Pliny, not PlinyPad)
                 - Some front end capabilities -- a simple search/synthesis interface (without filtering of search results) and an IDE plugin for what Vijay has done.
             - By the end of summer 
-                Frontend should support the interactive features where a user can help iteratively refine the search by choosing the most similar non-exact matches?
 
-**Future Extension [Or should be included in MVP]**
-    - Interactive feature where a user can help iteratively refine the search by choosing the most similar non-exact matches
-    - Support other languages
-    - Nice-to-have
+**Future Extension [Or should be included in MVP??]**
+    - Most challenging: Interactive feature where a user can help iteratively refine the search by choosing the most similar/relevant search results
+    - Support languages other than Java
+    - Nice-to-have: highly valued by users, standard techniques, not specific/core to Pliny
         - 3rd-party OAuth
         - Lasting repo that stores personal programs
         - Backend: Pending
+
 Problems & Questions
 
 Personal summary
