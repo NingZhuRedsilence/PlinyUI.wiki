@@ -2,7 +2,7 @@
 
 **Background of Pliny (What is Pliny/What does it do)**
 
-From one end, Pliny curates code from the internet (GitHub etc.), analyzes the correctness and features of the curated code, store them in a graph database such that the code are searchable by features. From the other end, a layer of analysis engine can generate queries based on statistical inference to search the code database. The search can be either to find principles of program synthesis to answer scientific questions or to find complete code to complete, verify or fix code snippets entered from interfaces facing end-users who build programs.
+From one end, Pliny 1) curates code from the internet (GitHub etc.), 2) analyzes the correctness, normalizes and extracts features of the curated code, 3) stores them in a graph database such that the code are searchable by features. From the other end, a layer of analysis engine can generate queries based on statistical inference to search the code database. The search can be either to find principles of program synthesis to answer scientific questions or to find complete code to complete, verify or fix code snippets entered from interfaces facing end-users who build programs.
 
 **Significance (Why is Pliny important)**
 
