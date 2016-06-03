@@ -1,10 +1,15 @@
 ##PlinyPad Documentation (05/16/2016 - )
 
 **Background of Pliny (What is Pliny/What does it do)**
+
 **Significance (Why is Pliny important)**
+
 **Methods (What about Pliny is essential for a dev to develop on top of Pliny)**
+
 **What is PlinyPad**
+
     1. Developer's Perspective
+
         - Problem statement
             Pliny needs to reach as many developers and general users as possible In order to test functionalities, improve algorithms for program synthesis, produce impact and attract developers to contribute
         - Solution
