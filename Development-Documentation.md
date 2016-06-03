@@ -11,13 +11,13 @@
     1. Developer's Perspective
 
         - Problem statement
-            Pliny needs to reach as many developers and general users as possible In order to test functionalities, improve algorithms for program synthesis, produce impact and attract developers to contribute
+            Pliny needs to reach as many developers and general users as possible, in order to test functionalities, improve algorithms for program synthesis, produce impact and attract developers to contribute to code base
         - Solution
-            Develop plugins for popular IDEs
-            To prompt the IDE plugins, make a web user interface as a trial version (partial feature or limited accesses in terms of languages or frequency of accessing?)
+            - Develop plugins for popular IDEs
+            - To prompt the IDE plugins, build a light web user interface as a trial version (Trial meaning? Partial feature or limited accesses in terms of languages or frequency of accessing? No intentional restriction needed if we release a basic yet attractive enough version and can attract devs to develop more and more features)
         - Features 
             - Supports Java code search
-            - Show off the unique features Pliny has, which solve some pain of developers
+            - Show off the unique features Pliny has, which solve some pain of developers (code completion, API prediction, )
             - Definition may need to be more SMART
             - For sample web UI (due in 3 weeks)
             
@@ -45,13 +45,12 @@
                 - Some front end capabilities -- a simple search/synthesis interface (without filtering of search results) and an IDE plugin for what Vijay has done.
             - By the end of summer 
     
-    1. User's Perspective on the Issue that Pliny Wants to Solve
+    2. User's Perspective on the Issue that Pliny Wants to Solve
 
         - Problem statement
             Often when programming a function or a system, the developer (experienced or beginner) has a general idea of what he/she wants to do but need to figure out the exact code to implement the function or the system. This implementation process is time-taking and error-prone. Additionally, often many algorithms have been implemented in many ways, in many programming languages, and been verified. 
         - Solution
-            Develop plugins for popular IDEs
-            To prompt the IDE plugins, make a web user interface as a trial version (partial feature or limited accesses in terms of languages or frequency of accessing?)
+            Have something that can tell the users what to do; to boost trust in the result, give explanation of why/how the result can execute what the users are trying to do. The result comes from search using information provided by the users (input: code pieces, keywords in programming languages, names of algorithms)
         - Features 
             - Supports Java code search
             - Show off the unique features Pliny has, which solve some pain of developers
