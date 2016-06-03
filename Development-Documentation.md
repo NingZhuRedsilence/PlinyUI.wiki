@@ -61,6 +61,7 @@
         - Requirements and specifications
 
 **Future Extension [Or should be included in MVP??]**
+
     - Most challenging: Interactive feature where a user can help iteratively refine the search by choosing the most similar/relevant search results
     - Support languages other than Java
     - Nice-to-have: highly valued by users, standard techniques, not specific/core to Pliny
