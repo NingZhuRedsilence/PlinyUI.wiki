@@ -68,19 +68,20 @@
         - Lasting repo that stores personal programs
         - Backend: Pending
 
-Problems & Questions
+**Problems & Questions**
 
-- What kind of transformation/normalization should user input take before being process-able by PDB? Where should the pre-processing happen? Constraints & challenges & corner cases?
+- *What kind of transformation/normalization should user input take before being process-able by PDB? Where should the pre-processing happen? Constraints & challenges & corner cases?* 
 
-- What info should be in the Result? Should have a description of what the user is trying to do/explanation of the code 
+- *What info in result are essential to users?* Code snippet; description of what the user is trying to do or an explanation of what the code does?
+
 Have predetermined demo use case (Demo plan) --> only possible for preloaded searches (e.g. binary search)?
 
-- How is this better than Google? First, test-case verification
+- *How is this better than Google?* First, test-case verification
+
+- *The difference b/w Pliny & Eclipse autocompletion?* Code snippets that can compile & pass test cases ← gotta take in user test cases to prove that the code is what the user wants
 
 Goal: Make a user interface for Pliny, for Java by the end of summer, that will show off how unique and powerful Pliny is and solve some pain of developers such that they will want to use Pliny plugin & even develop for Pliny → Need to be more SMART
 
-The difference b/w Pliny & Eclipse autocompletion
-Code snippets that can compile & pass test cases ← gotta take in user test cases to prove that the code is what the user wants
 
 Optimization
 - Features of TA4 layer & features of the UI that can be grouped into different use cases and affect design of UI
